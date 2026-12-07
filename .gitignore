@@ -1,0 +1,7 @@
+*.img
+*.img.*
+*.ext4
+*.tar.*
+*.vhdx
+*.log
+.env*
