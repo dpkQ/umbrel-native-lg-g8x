@@ -15,3 +15,5 @@ Experimental native Linux boot of umbrelOS on the LG G8X LM-G850EMW (mh2lm) usin
 The first test used Fastboot to load a boot image into RAM and USB to reach the root filesystem. It required an unlocked bootloader and did not require OTG or a microSD card. The standalone test used an internal ext4 root filesystem on userdata and a separate boot image. Replacing the Android userdata filesystem erases Android data.
 
 This repository currently documents the experiment. A clean installer, exact source and build inputs, and a reproducible standalone installation procedure are pending. The development root filesystem was used for interactive testing and is not a release image.
+
+See the [standalone installation guide](INSTALL.md) for the tested setup, boot checks, and known limits.
